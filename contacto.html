@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contacto | API Dogs</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="bg-slate-50 text-slate-800">
+  <header class="bg-indigo-600 text-white">
+    <nav class="max-w-5xl mx-auto flex gap-6 p-4 text-sm md:text-base">
+      <a href="index.html">Home</a>
+      <a href="api.html">API</a>
+      <a class="font-semibold" href="contacto.html">Contacto</a>
+    </nav>
+  </header>
+
+  <main class="max-w-md mx-auto p-6">
+    <h1 class="text-2xl font-bold mb-4">Contacto</h1>
+
+    <form id="form-contacto" class="space-y-3 card">
+      <input class="input" type="text" name="nombre" placeholder="Nombre" required />
+      <input class="input" type="email" name="correo" placeholder="Correo" required />
+      <textarea class="input" name="mensaje" placeholder="Mensaje" rows="4"></textarea>
+      <button class="btn-primary w-full">Enviar</button>
+    </form>
+
+    <!-- Toast -->
+    <div id="toast" class="toast hidden">¡Gracias por tu mensaje! 🥳</div>
+  </main>
+
+  <footer class="text-center text-sm py-6 text-slate-500">Formulario con validación básica</footer>
+  <script src="app.js"></script>
+</body>
+</html>
